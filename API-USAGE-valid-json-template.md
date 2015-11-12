@@ -1,8 +1,8 @@
-Welcome to the valid-json-template wiki!
+# Welcome to the valid-json-template wiki!
 
 **API USAGE : valid-json-template**
 
-Template JSON OBJECT
+**_Template JSON Object_**
 
 `var myTemplate = {`
   `"user": {`
@@ -12,7 +12,7 @@ Template JSON OBJECT
   `}`
 `};`
 
-Template JSON OBJECT
+**_Test Data_**
 
 `var myData = {`
   `"biography": "Hello world, 42.",`
@@ -25,9 +25,12 @@ Template JSON OBJECT
 `}`
 
 `function(Template)(Data)`
+
 **Example**
 
-`function(JSON.stringify(myTemplate))(myData))` would return following output
+`function(JSON.stringify(myTemplate))(myData))` 
+
+would return following output
 
 `{`
   `"user": {`
