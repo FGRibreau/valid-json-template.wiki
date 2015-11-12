@@ -1,5 +1,3 @@
-# Welcome to the valid-json-template wiki!
-
 **API USAGE : valid-json-template**
 
 **_Template JSON Object_**
