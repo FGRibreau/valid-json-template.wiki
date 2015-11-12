@@ -28,7 +28,7 @@
 
 **Example**
 
-`function(JSON.stringify(myTemplate))(myData))` 
+`function(JSON.stringify(myTemplate))(myData)` 
 
 would return following output
 
